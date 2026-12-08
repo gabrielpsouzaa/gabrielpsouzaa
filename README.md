@@ -19,7 +19,7 @@ Tenho interesse em desenvolvimento web, criação de sistemas, APIs, interfaces 
 ## <p align="left">📬 Contato:</p>
 
 ![Static Badge](https://img.shields.io/badge/GMAIL-%23EA4335?style=for-the-badge&logo=gmail&logoColor=white)
-![Static Badge](https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge)</i> <a href="https://www.linkedin.com/in/gabriel-pinto-de-souza-vieira-rocha-4a6a0a398/" target="_blank">
+![Static Badge](https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge)
 
   
 
